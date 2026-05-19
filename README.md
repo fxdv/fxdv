@@ -1,16 +1,13 @@
-## Hi there 👋
+```
+___________       ____________   ____
+\_   _____/__  ___\______ \   \ /   /
+ |    __) \  \/  / |    |  \   Y   / 
+ |     \   >    <  |    `   \     /  
+ \___  /  /__/\_ \/_______  /\___/   
+     \/         \/        \/         
+     
+-- Zero-day cognition for the singularity stack --
 
-<!--
-**fxdv/fxdv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* mail:  master-lame-master@protonmail.com
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
