@@ -6,7 +6,7 @@ ___________       ____________   ____
  \___  /  /__/\_ \/_______  /\___/   
      \/         \/        \/         
      
--- Zero-day cognition for the singularity stack --
+-- Deep-tech zero-day cognition for the singularity stack --
 
 * mail:  master-lame-master@protonmail.com
 
