@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="fd-leather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1412"/>
+      <stop offset="60%" stop-color="#2a1e1c"/>
+      <stop offset="100%" stop-color="#5c2328"/>
+    </linearGradient>
+    <linearGradient id="fd-fold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141110"/>
+      <stop offset="50%" stop-color="#5c2328"/>
+      <stop offset="100%" stop-color="#141110"/>
+    </linearGradient>
+  </defs>
+  <!-- Side profile -->
+  <path d="M40 160 Q60 155 80 158 L120 150 Q180 130 260 125 Q300 123 340 128 L350 135 L355 160 L350 170 L40 170 Z" fill="url(#fd-leather)" stroke="#141110" stroke-width="0.5"/>
+  <!-- Fold cascade -->
+  <path d="M100 155 L105 148 L110 155 L115 147 L120 155 L125 146 L130 155" stroke="url(#fd-fold)" stroke-width="2" fill="none"/>
+  <path d="M130 152 L135 145 L140 152 L145 144 L150 152 L155 143 L160 152" stroke="url(#fd-fold)" stroke-width="2" fill="none"/>
+  <!-- Elongated fang toe -->
+  <path d="M340 128 Q370 120 390 115 L395 118 L390 135 Q370 132 350 135 Z" fill="url(#fd-leather)" stroke="#5c2328" stroke-width="0.5"/>
+  <!-- Titanium sliver at tip -->
+  <path d="M388 114 L395 112 L396 118 L390 120 Z" fill="#7a7882"/>
+  <!-- Lancet arch topline -->
+  <path d="M200 130 Q220 110 240 125" stroke="#141110" stroke-width="1" fill="none"/>
+  <path d="M280 125 Q300 105 320 122" stroke="#141110" stroke-width="1" fill="none"/>
+  <!-- Heel counter plate -->
+  <rect x="55" y="138" width="22" height="14" rx="1" fill="#7a7882" opacity="0.8"/>
+  <circle cx="58" cy="141" r="1" fill="#5c5a62"/>
+  <circle cx="74" cy="149" r="1" fill="#5c5a62"/>
+  <!-- Eyelets -->
+  <circle cx="200" cy="138" r="2.5" fill="none" stroke="#7a7882" stroke-width="0.8"/>
+  <circle cx="215" cy="135" r="2.5" fill="none" stroke="#7a7882" stroke-width="0.8"/>
+  <circle cx="230" cy="133" r="2.5" fill="none" stroke="#7a7882" stroke-width="0.8"/>
+  <circle cx="245" cy="131" r="2.5" fill="none" stroke="#7a7882" stroke-width="0.8"/>
+  <!-- Laces with needle aglets -->
+  <path d="M200 138 L245 131" stroke="#141110" stroke-width="0.5"/>
+  <line x1="198" y1="142" x2="196" y2="152" stroke="#7a7882" stroke-width="0.6"/>
+  <line x1="247" y1="135" x2="249" y2="145" stroke="#7a7882" stroke-width="0.6"/>
+  <!-- Stacked heel -->
+  <rect x="45" y="158" width="35" height="14" fill="#2a1e1c" stroke="#141110" stroke-width="0.3"/>
+  <line x1="45" y1="162" x2="80" y2="162" stroke="#5c2328" stroke-width="0.3"/>
+  <line x1="45" y1="166" x2="80" y2="166" stroke="#5c2328" stroke-width="0.3"/>
+  <!-- Side D-ring -->
+  <circle cx="170" cy="150" r="3" fill="none" stroke="#7a7882" stroke-width="0.6"/>
+  <!-- Construction lines -->
+  <line x1="0" y1="180" x2="400" y2="180" stroke="#141110" stroke-width="0.2" opacity="0.3"/>
+  <text x="10" y="195" font-family="monospace" font-size="6" fill="#141110" opacity="0.3">REF. FD-001 · FANG DERBY · CAPUT MORTUUM</text>
+</svg>

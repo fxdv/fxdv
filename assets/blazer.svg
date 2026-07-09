@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="bl-leather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1412"/>
+      <stop offset="60%" stop-color="#2a1e1c"/>
+      <stop offset="100%" stop-color="#4a2a2e"/>
+    </linearGradient>
+  </defs>
+  <!-- Body -->
+  <path d="M110 70 L110 260 L250 260 L250 70 Q180 50 180 50 Q110 50 110 70 Z" fill="url(#bl-leather)" stroke="#141110" stroke-width="0.5"/>
+  <!-- Asymmetric lapels -->
+  <path d="M110 70 L130 130 L150 100 L180 70 Z" fill="#141110" opacity="0.15" stroke="#5c2328" stroke-width="0.5"/>
+  <path d="M250 70 L230 125 L210 95 L180 70 Z" fill="#141110" opacity="0.1" stroke="#5c2328" stroke-width="0.5"/>
+  <!-- Raw lapel edges -->
+  <line x1="130" y1="130" x2="150" y2="100" stroke="#5c2328" stroke-width="0.8"/>
+  <line x1="230" y1="125" x2="210" y2="95" stroke="#5c2328" stroke-width="0.8"/>
+  <!-- Collar plate -->
+  <rect x="168" y="58" width="16" height="8" rx="0.5" fill="#7a7882" opacity="0.8"/>
+  <!-- Screw-face buttons -->
+  <circle cx="180" cy="145" r="5" fill="#7a7882"/>
+  <line x1="175" y1="145" x2="185" y2="145" stroke="#5c5a62" stroke-width="1"/>
+  <circle cx="180" cy="175" r="5" fill="#7a7882"/>
+  <line x1="175" y1="175" x2="185" y2="175" stroke="#5c5a62" stroke-width="1"/>
+  <!-- Welt pockets -->
+  <rect x="130" y="195" width="35" height="3" rx="0.5" fill="#141110" opacity="0.3"/>
+  <rect x="195" y="195" width="35" height="3" rx="0.5" fill="#141110" opacity="0.3"/>
+  <rect x="140" y="120" width="20" height="2.5" rx="0.5" fill="#141110" opacity="0.3"/>
+  <!-- Sleeves -->
+  <path d="M110 85 L75 170 L90 175 L115 95 Z" fill="url(#bl-leather)" stroke="#141110" stroke-width="0.5"/>
+  <path d="M250 85 L285 170 L270 175 L245 95 Z" fill="url(#bl-leather)" stroke="#141110" stroke-width="0.5"/>
+  <!-- Elbow fold-work -->
+  <path d="M78 140 Q81 132 84 140 Q87 131 90 140 Q93 130 96 140" stroke="#5c2328" stroke-width="1.5" fill="none"/>
+  <path d="M272 140 Q275 132 278 140 Q281 131 284 140 Q287 130 290 140" stroke="#5c2328" stroke-width="1.5" fill="none"/>
+  <!-- Cuff buttons -->
+  <circle cx="82" cy="168" r="2.5" fill="#7a7882"/>
+  <circle cx="88" cy="170" r="2.5" fill="#7a7882"/>
+  <circle cx="94" cy="172" r="2.5" fill="#7a7882"/>
+  <circle cx="278" cy="168" r="2.5" fill="#7a7882"/>
+  <circle cx="272" cy="170" r="2.5" fill="#7a7882"/>
+  <circle cx="266" cy="172" r="2.5" fill="#7a7882"/>
+  <!-- Vault ribs (back inset) -->
+  <g transform="translate(280, 20)" opacity="0.5">
+    <path d="M20 60 Q40 90 40 140 Q40 180 30 210" stroke="#141110" stroke-width="0.4" fill="none"/>
+    <path d="M60 60 Q40 90 40 140 Q40 180 50 210" stroke="#141110" stroke-width="0.4" fill="none"/>
+    <path d="M25 55 Q40 75 40 100" stroke="#141110" stroke-width="0.3" fill="none"/>
+    <path d="M55 55 Q40 75 40 100" stroke="#141110" stroke-width="0.3" fill="none"/>
+    <!-- Spine strap -->
+    <line x1="40" y1="55" x2="40" y2="100" stroke="#141110" stroke-width="0.5"/>
+    <rect x="35" y="70" width="10" height="2" fill="#7a7882" opacity="0.6"/>
+    <!-- Center vent -->
+    <line x1="40" y1="210" x2="40" y2="230" stroke="#141110" stroke-width="0.3"/>
+  </g>
+  <text x="10" y="295" font-family="monospace" font-size="6" fill="#141110" opacity="0.3">REF. BL-001 · BLAZER · CAPUT MORTUUM</text>
+</svg>
