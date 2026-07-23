@@ -8,6 +8,6 @@ ___________       ____________   ____
      
 -- Deep-tech zero-day cognition for the singularity stack --
 
-* mail:  master-lame-master@protonmail.com
+* mail:  fxdv@tutanota.de
 
 ```
